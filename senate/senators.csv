@@ -1,6 +1,5 @@
 state,bioguideid,member_id,first_name,last_name,suffix,party,town,office,state_rank
 MD,A000382,S428,Angela D.,Alsobrooks,,D,Upper Marlboro,374 Russell,2
-OK,A000383,S440,Alan,Armstrong,,R,Tulsa,330 Hart,2
 WI,B001230,S354,Tammy,Baldwin,,D,Madison,141 Hart,2
 IN,B001299,S429,Jim,Banks,,R,Columbia City,303 Hart,2
 WY,B001261,S317,John,Barrasso,,R,Casper,307 Dirksen,1
@@ -38,6 +37,7 @@ TN,H000601,S407,Bill,Hagerty,,R,Nashville,251 Russell,2
 NH,H001076,S388,Margaret Wood,Hassan,,D,Newfields,324 Hart,2
 MO,H001089,S399,Josh,Hawley,,R,Springfield,381 Russell,1
 NM,H001046,S359,Martin,Heinrich,,D,Albuquerque,709 Hart,1
+OK,H001082,S442,Kevin,Hern,,R,Tulsa,142 Hart,2
 CO,H000273,S408,John W.,Hickenlooper,,D,Denver,316 Hart,2
 HI,H001042,S361,Mazie K.,Hirono,,D,Honolulu,109 Hart,2
 ND,H001061,S344,John,Hoeven,,R,Bismarck,338 Russell,1

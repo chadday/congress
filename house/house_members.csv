@@ -54,7 +54,7 @@ CA30,F000483,"FRIEDMAN,LAURA","Friedman, Laura",Ms.,Laura,,Friedman,,Laura Fried
 CA31,C001123,"CISNEROS,GILBERT","Cisneros, Gilbert",Mr.,Gilbert,Ray,Cisneros,Jr.,"Gilbert Ray Cisneros, Jr.",Mr. Cisneros,116,D,D,CA,California,31st,Covina,RHOB,2463,20515,0531,(202) 225-5256,20241105,20250103
 CA32,S000344,"SHERMAN,BRAD","Sherman, Brad",Mr.,Brad,,Sherman,,Brad Sherman,Mr. Sherman,118,D,D,CA,California,32nd,Sherman Oaks,RHOB,2365,20515,0532,(202) 225-5911,20241105,20250103
 CA33,A000371,"AGUILAR,PETE","Aguilar, Pete",Mr.,Pete,,Aguilar,,Pete Aguilar,Mr. Aguilar,118,D,D,CA,California,33rd,Redlands,CHOB,108,20515,0533,(202) 225-3201,20241105,20250103
-CA34,G000585,"GOMEZ,JIMMY","Gomez, Jimmy",Mr.,Jimmy,,Gomez,,Jimmy Gomez,Mr. Gomez,118,D,D,CA,California,34th,Los Angeles,CHOB,506,20515,0534,(202) 225-6235,20241105,20250103
+CA34,,,,,,,,,,,0,,,CA,California,34th,,CHOB,506,20515,0534,(202) 225-6235,,
 CA35,T000474,"TORRES,NORMA","Torres, Norma",Mrs.,Norma,J.,Torres,,Norma J. Torres,Mrs. Torres of California,118,D,D,CA,California,35th,Pomona,RHOB,2227,20515,0535,(202) 225-6161,20241105,20250103
 CA36,L000582,"LIEU,TED","Lieu, Ted",Mr.,Ted,,Lieu,,Ted Lieu,Mr. Lieu,118,D,D,CA,California,36th,Torrance,RHOB,2454,20515,0536,(202) 225-3976,20241105,20250103
 CA37,K000400,"KAMLAGERDOVE,SYDNEY","Kamlager-Dove, Sydney",Ms.,Sydney,,Kamlager-Dove,,Sydney Kamlager-Dove,Ms. Kamlager-Dove,118,D,D,CA,California,37th,Los Angeles,CHOB,144,20515,0537,(202) 225-7084,20241105,20250103
@@ -316,7 +316,7 @@ OH12,B001306,"BALDERSON,TROY","Balderson, Troy",Mr.,Troy,,Balderson,,Troy Balder
 OH13,S001223,"SYKES,EMILIA","Sykes, Emilia",Mrs.,Emilia,Strong,Sykes,,Emilia Strong Sykes,Mrs. Sykes,118,D,D,OH,Ohio,13th,Akron,LHOB,1217,20515,3513,(202) 225-6265,20241105,20250103
 OH14,J000295,"JOYCE,DAVID","Joyce, David",Mr.,David,P.,Joyce,,David P. Joyce,Mr. Joyce of Ohio,118,R,R,OH,Ohio,14th,South Russell Village,RHOB,2065,20515,3514,(202) 225-5731,20241105,20250103
 OH15,C001126,"CAREY,MIKE","Carey, Mike",Mr.,Mike,,Carey,,Mike Carey,Mr. Carey,118,R,R,OH,Ohio,15th,Columbus,LHOB,1433,20515,3515,(202) 225-2015,20241105,20250103
-OK01,H001082,"HERN,KEVIN","Hern, Kevin",Mr.,Kevin,,Hern,,Kevin Hern,Mr. Hern of Oklahoma,118,R,R,OK,Oklahoma,1st,Tulsa,CHOB,171,20515,3601,(202) 225-2211,20241105,20250103
+OK01,T000493,"TEDFORD,MARK","Tedford, Mark",Mr.,Mark,,Tedford,,Mark Tedford,Mr. Tedford,0,R,R,OK,Oklahoma,1st,Tulsa,CHOB,451,20515,3601,(202) 225-2211,20261103,20261130
 OK02,B001317,"BRECHEEN,JOSH","Brecheen, Josh",Mr.,Josh,,Brecheen,,Josh Brecheen,Mr. Brecheen,118,R,R,OK,Oklahoma,2nd,Coalgate,CHOB,351,20515,3602,(202) 225-2701,20241105,20250103
 OK03,L000491,"LUCAS,FRANK","Lucas, Frank",Mr.,Frank,D.,Lucas,,Frank D. Lucas,Mr. Lucas,118,R,R,OK,Oklahoma,3rd,Cheyenne,RHOB,2405,20515,3603,(202) 225-5565,20241105,20250103
 OK04,C001053,"COLE,TOM","Cole, Tom",Mr.,Tom,,Cole,,Tom Cole,Mr. Cole,118,R,R,OK,Oklahoma,4th,Moore,RHOB,2207,20515,3604,(202) 225-6165,20241105,20250103
